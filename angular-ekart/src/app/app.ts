@@ -2,7 +2,8 @@ import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { HeaderComponent } from './header/header.component';
 import { TopHeader } from "./top-header/top-header";
-import { ProductList } from './product-list/product-list';
+import { Container } from './container/container';
+
 
 @Component({
   selector: 'app-root',
@@ -11,7 +12,7 @@ import { ProductList } from './product-list/product-list';
     RouterOutlet, 
     HeaderComponent, 
     TopHeader,
-    ProductList],
+    Container],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
